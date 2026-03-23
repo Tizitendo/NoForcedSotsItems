@@ -1,0 +1,11 @@
+﻿{
+	"name": "NoForcedSotsItems",
+	"version_number": "1.0.0",
+	"website_url": "https://github.com/Tizitendo/FS_AI_Fix",
+	"description": "removes the forced sots items from halcyonite shrines and halcyon blessings",
+	"dependencies": [
+		"bbepis-BepInExPack-5.4.2108",
+		"RiskofThunder-HookGenPatcher-1.2.3",
+		"score-MiscFixes-1.5.7"
+	]
+}
